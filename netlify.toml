@@ -1,0 +1,35 @@
+# Configuration Netlify. Next.js est détecté automatiquement.
+[build]
+  command = "npm run build"
+
+# Sécurité et performance : en-têtes envoyés avec chaque page.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Polices, images et logos : mis en cache longtemps par le navigateur.
+[[headers]]
+  for = "/brand/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/realisations/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Les copies de test (aperçus de modifications, autres branches) ne doivent pas
+# être indexées : seule l'adresse principale doit apparaître dans Google.
+[context.deploy-preview]
+  [[context.deploy-preview.headers]]
+    for = "/*"
+    [context.deploy-preview.headers.values]
+      X-Robots-Tag = "noindex, nofollow"
+[context.branch-deploy]
+  [[context.branch-deploy.headers]]
+    for = "/*"
+    [context.branch-deploy.headers.values]
+      X-Robots-Tag = "noindex, nofollow"

@@ -1,6 +1,8 @@
 import { type Category, byCategory, realisations } from "./realisations";
 
 export type Prestation = { title: string; detail?: string };
+export type Situation = { title: string; text: string };
+export type Faq = { q: string; a: string };
 
 export type Service = {
   slug: Category;
@@ -34,7 +36,7 @@ export const services: Service[] = [
     summary: "Dépannage, réparation et installation, du robinet à la salle de bain complète.",
     heading: "Plombier à Montpellier",
     lead: "Fuite, engorgement, robinetterie ou salle de bain à refaire : Entreprise BARRY dépanne, répare et installe à Montpellier et alentours.",
-    metaTitle: "Plombier à Montpellier : dépannage, installation, sanitaires",
+    metaTitle: "Plombier à Montpellier, dépannage",
     metaDescription:
       "Dépannage plomberie à Montpellier : fuites, débouchage, chauffe-eau, sanitaires, salle de bain et cuisine. Demandez votre devis à Entreprise BARRY.",
     prestations: [
@@ -81,7 +83,7 @@ export const services: Service[] = [
     summary: "Installation, entretien et dépannage de chaudières et d'équipements de chauffage.",
     heading: "Chauffage à Montpellier",
     lead: "Chaudière, chauffe-eau, équipements de chauffage : installation, entretien et dépannage à Montpellier et alentours.",
-    metaTitle: "Chauffage à Montpellier : installation, entretien, dépannage",
+    metaTitle: "Chauffage à Montpellier, installation",
     metaDescription:
       "Chauffage à Montpellier : installation de chaudières, chauffe-eau, entretien, maintenance et dépannage. Demandez votre devis à Entreprise BARRY.",
     prestations: [
@@ -125,7 +127,7 @@ export const services: Service[] = [
     summary: "Installation de climatiseurs split, multisplit et gainables, entretien et dépannage.",
     heading: "Climatisation à Montpellier",
     lead: "Installation, mise en service, entretien et dépannage de climatiseurs split, multisplit et gainables à Montpellier et alentours.",
-    metaTitle: "Installation de climatisation à Montpellier : split, multisplit, gainable",
+    metaTitle: "Installation de climatisation à Montpellier",
     metaDescription:
       "Installation de climatisation à Montpellier : split, multisplit, gainable. Entretien, recharge de gaz et dépannage. Demandez votre devis à Entreprise BARRY.",
     prestations: [
@@ -169,7 +171,7 @@ export const services: Service[] = [
     summary: "Logements, bureaux, commerces et locaux professionnels, y compris après travaux.",
     heading: "Nettoyage professionnel à Montpellier",
     lead: "Nettoyage de logements, bureaux, commerces et locaux professionnels, régulier ou ponctuel, et remise en état après travaux.",
-    metaTitle: "Nettoyage professionnel à Montpellier : logements, bureaux, commerces",
+    metaTitle: "Nettoyage professionnel à Montpellier",
     metaDescription:
       "Nettoyage professionnel à Montpellier : logements, bureaux, commerces, copropriétés, fin de chantier et remise en état après travaux. Devis à Entreprise BARRY.",
     prestations: [

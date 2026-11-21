@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { Marquee } from "@/components/ui/Marquee";
 import { Reveal } from "@/components/ui/Reveal";
 
-/** Chaque métier a sa « température » : c'est le fil conducteur du design. */
+
 const meta: Record<string, { Icon: LucideIcon; tone: string; text: string; reading: string }> = {
   plomberie: { Icon: Droplets, tone: "var(--color-cold-deep)", text: "text-cold-deep", reading: "Eau · 38°" },
   chauffage: { Icon: Flame, tone: "var(--color-hot-deep)", text: "text-hot-deep", reading: "Chaud · 60°" },

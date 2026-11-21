@@ -13,8 +13,10 @@ import { PipePair } from "@/components/ui/PipePair";
 import { Reveal } from "@/components/ui/Reveal";
 import { Words } from "@/components/ui/Words";
 import { CtaFinal } from "@/components/sections/CtaFinal";
+import { FaqSection, PrestationsDetail, ProcessAndTips, Situations } from "@/components/sections/ServiceSections";
 import { after } from "@/lib/motion";
 import { pageMetadata } from "@/lib/seo";
+import { Marquee } from "@/components/ui/Marquee";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -78,23 +80,18 @@ export default async function ServicePage({ params }: Props) {
         </Container>
       </section>
 
-      <section className="bg-white py-20 lg:py-28">
-        <Container>
-          <Reveal>
-            <h2 className="title-second">Prestations de {name}</h2>
-          </Reveal>
-          <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
-            {s.prestations.map((p, i) => (
-              <Reveal as="li" key={p.title} delay={(i % 2) * 90 + Math.floor(i / 2) * 50} className="border-t border-line">
-                <div className="-mx-3 rounded-md px-3 py-4 transition-colors duration-300 hover:bg-paper">
-                  <span className="font-semibold">{p.title}</span>
-                  {p.detail && <span className="block text-ink-soft text-[1rem]">{p.detail}</span>}
-                </div>
-              </Reveal>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      <PrestationsDetail name={name} items={s.prestations} />
+      
+      {/* Marques qui defilent */}
+      <Marquee
+              items={["Dépannage", "Chaudières", "Recherche de fuites", "Climatisation", "Chauffe-eau", "Salle de bain", "Nettoyage après travaux"]}
+              className="border-y border-line py-5 text-ink"
+      />
+
+      <Situations title={s.situationsTitle} items={s.situations} />
+      <ProcessAndTips tips={s.tips} />
+      
+      
 
       {photos.length > 0 && (
         <section className="py-20 lg:py-28">

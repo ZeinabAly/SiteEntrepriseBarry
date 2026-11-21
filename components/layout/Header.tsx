@@ -164,20 +164,36 @@ export function Header() {
           </div>
 
           {/* Menu mobile/tablette */}
+          
           <button
             type="button"
             aria-expanded={open}
             aria-controls="menu-mobile"
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
             onClick={() => setOpen((value) => !value)}
-            className="relative flex h-11 w-11 items-center justify-center rounded-full border border-line bg-white transition-colors hover:border-hot-deep lg:hidden"
+            className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-line bg-white transition-colors duration-200 hover:border-hot-deep lg:hidden"
           >
-            {open ? (
-              <X size={21} aria-hidden="true" />
-            ) : (
-              <Menu size={21} aria-hidden="true" />
-            )}
+            <Menu
+              size={21}
+              aria-hidden="true"
+              className={`absolute transition-all duration-300 ease-in-out ${
+                open
+                  ? "rotate-90 scale-50 opacity-0"
+                  : "rotate-0 scale-100 opacity-100"
+              }`}
+            />
+
+            <X
+              size={21}
+              aria-hidden="true"
+              className={`absolute transition-all duration-300 ease-in-out ${
+                open
+                  ? "rotate-0 scale-100 opacity-100"
+                  : "-rotate-90 scale-50 opacity-0"
+              }`}
+            />
           </button>
+
         </div>
       </div>
 

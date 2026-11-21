@@ -21,7 +21,7 @@ export function Pourquoi() {
           {reasons.map(({ Icon, title, text, cls }, i) => {
             const colored = cls.includes("text-white");
             return (
-              <Reveal as="li" key={title} delay={i * 100} className={`group relative overflow-hidden rounded-[1.5rem] p-8 transition-transform duration-500 hover:-translate-y-1 ${cls}`}>
+              <Reveal as="li" key={title} delay={i * 100} className={`group relative overflow-hidden rounded-[1.5rem] p-8 ${cls}`}>
                 <Icon
                   aria-hidden="true"
                   size={120}
