@@ -5,7 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { MobileCallBar } from "@/components/layout/MobileCallBar";
 import { site } from "@/data/site";
-import { localBusinessSchema } from "@/lib/schema";
+import { localBusinessSchema, websiteSchema  } from "@/lib/schema";
 
 const bricolage = localFont({
   src: "./fonts/bricolage.woff2",
@@ -35,6 +35,9 @@ export const metadata: Metadata = {
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Entreprise BARRY, plomberie, chauffage, climatisation et nettoyage" }],
   },
   twitter: { card: "summary_large_image" },
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+  ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+  : undefined,
 };
 
 export const viewport: Viewport = {
@@ -67,6 +70,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }}
         />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }} />
       </body>
     </html>
   );

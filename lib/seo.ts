@@ -7,7 +7,7 @@ const ogImage = { url: "/og.png", width: 1200, height: 630, alt: "Entreprise BAR
 /** Métadonnées d'une page : titre, description, URL canonique et Open Graph. */
 export function pageMetadata({ title, description, path }: Input): Metadata {
   return {
-    title,
+    title: path === "/" ? { absolute: title } : title,
     description,
     alternates: { canonical: path },
     openGraph: { title, description, url: path, type: "website", locale: "fr_FR", siteName: "Entreprise BARRY", images: [ogImage] },
