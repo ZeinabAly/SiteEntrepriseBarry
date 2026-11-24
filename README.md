@@ -1,7 +1,9 @@
-# Site vitrine d'Entreprise BARRY
+# Site vitrine de l'Entreprise BARRY
 
 Plomberie, chauffage, climatisation et nettoyage à Montpellier et alentours.
 Next.js (App Router), React, TypeScript strict, Tailwind CSS, Lucide React. Le site est entièrement statique : pas de base de données, pas d'authentification, pas d'API.
+
+**Lien vers le site : https://entreprise-barry.netlify.app/**
 
 ## Installer et lancer
 
