@@ -1,6 +1,5 @@
 /**
- * Déroulé d'une demande, affiché sur chaque page de service.
- * Texte rédigé à partir de la fiche de l'entreprise : à valider par le propriétaire.
+ * Déroulé d'une demande, affiché sur chaque page de service
  */
 export const steps = [
   {

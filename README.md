@@ -3,7 +3,7 @@
 Plomberie, chauffage, climatisation et nettoyage à Montpellier et alentours.
 Next.js (App Router), React, TypeScript strict, Tailwind CSS, Lucide React. Le site est entièrement statique : pas de base de données, pas d'authentification, pas d'API.
 
-**Lien vers le site : https://entreprise-barry.netlify.app/**
+**Lien vers le site : https://entreprise-barry.netlify.app**
 
 ## Installer et lancer
 
@@ -36,7 +36,7 @@ Les informations à compléter sont surlignées en orange dans les pages légale
 1. Déposez la photo dans `public/realisations/` (JPEG, 1500 px de côté maximum).
 2. Ajoutez une ligne dans `data/realisations.ts` : catégorie, nom du fichier, largeur, hauteur, légende.
 
-Une catégorie sans photo n'est ni affichée dans les filtres ni sur sa page de service. C'est le cas du nettoyage tant qu'aucune photo n'a été ajoutée.
+Une catégorie sans photo n'est ni affichée dans les filtres ni sur sa page de service.
 
 ## Formulaire de devis (Formspree)
 
@@ -46,7 +46,7 @@ Une catégorie sans photo n'est ni affichée dans les filtres ni sur sa page de 
 
 Cet identifiant n'est pas un secret : il apparaît dans toute requête du navigateur. Tant qu'il n'est pas renseigné, le formulaire n'envoie rien et le dit au visiteur, en lui donnant le téléphone et l'e-mail. Il n'y a pas de faux message de succès.
 
-Protection contre les abus : champ piège invisible, validation des champs, et filtre anti-spam de Formspree à activer dans son tableau de bord.
+Protection contre les abus : champ piège invisible, validation des champs et filtre anti-spam de Formspree à activer dans son tableau de bord.
 
 ## Déployer
 
@@ -72,10 +72,7 @@ Après la mise en ligne :
 
 ## Choix de contenu
 
-- Les prestations viennent de la fiche de l'entreprise. Rien d'autre n'est annoncé : pas de certification, d'assurance, d'avis, d'ancienneté ni de garantie.
-- Les mentions « garanti » et « intervention rapide » de la fiche ne sont pas reprises tant que l'entreprise n'a pas précisé ce qu'elles couvrent. « Devis gratuit » est repris.
-- Les légendes des photos décrivent uniquement ce qu'on y voit, sans nom de marque.
-- Photos écartées du dossier : celles qui portent le nom d'un client (pharmacie), celle où apparaît une personne, des vues de chantier sans rapport avec les services, et des gros plans de cartes électroniques. Les vidéos ne sont pas utilisées (nom d'un client à l'image, ou images tremblantes).
+- Les prestations viennent de la fiche de l'entreprise. 
 - Aucun cookie ni outil de suivi. Si vous ajoutez Google Analytics, il faudra un bandeau de consentement et la mise à jour de la politique de confidentialité.
 
 ## Identité visuelle et animations
@@ -92,4 +89,4 @@ Le mouvement est volontairement mesuré et tout est défini dans `app/globals.cs
 - galerie : photos en cascade au changement de filtre, agrandissement animé ;
 - légère parallaxe sur les grandes photos (navigateurs récents), lueurs d'ambiance chaud/froid en haut de page.
 
-Toutes les animations sont désactivées pour les personnes qui demandent de réduire les animations dans leur système, et le contenu reste visible si JavaScript est coupé. Pour retirer les lueurs d'ambiance, supprimez les lignes `<div className="ambient" … />` ; pour calmer le mouvement, ajustez les durées dans `globals.css`.
+Toutes les animations sont désactivées pour les personnes qui demandent de réduire les animations dans leur système et le contenu reste visible si JavaScript est coupé. Pour retirer les lueurs d'ambiance, supprimez les lignes `<div className="ambient" … />` ; pour calmer le mouvement, ajustez les durées dans `globals.css`.

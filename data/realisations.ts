@@ -17,7 +17,6 @@ export const categoryLabels: Record<Category, string> = {
 };
 
 /**
- * Seules des photos réellement fournies par l'entreprise figurent ici.
  * Pour ajouter une réalisation : déposez l'image dans public/realisations
  * puis ajoutez une ligne. Une catégorie sans photo n'est pas affichée.
  */

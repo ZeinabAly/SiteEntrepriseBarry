@@ -10,7 +10,7 @@ export const site = {
   signature: "Notre expertise, votre confort !",
   description:
     "Plomberie, chauffage, climatisation et nettoyage à Montpellier et alentours, pour les particuliers, les professionnels et les collectivités.",
-  // Renseigner NEXT_PUBLIC_SITE_URL avant la mise en ligne (voir README).
+  
   url: (process.env.NEXT_PUBLIC_SITE_URL || process.env.URL || "http://localhost:3000").replace(/\/$/, ""),
   phone: {
     display: "07 65 54 98 01",
