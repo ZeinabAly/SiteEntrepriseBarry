@@ -9,7 +9,7 @@ import { Zone } from "@/components/sections/Zone";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Plombier, chauffage, climatisation et nettoyage à Montpellier",
+  title: "Entreprise BARRY | Plombier, chauffage, climatisation et nettoyage à Montpellier",
   description:
     "Entreprise BARRY : dépannage plomberie, chauffage, installation de climatisation et nettoyage professionnel à Montpellier et alentours. Devis gratuit.",
   path: "/",
